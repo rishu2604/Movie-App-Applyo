@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 6, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 6, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 24, "column": 0}, "map": {"version":3,"sources":["file:///home/13845k/Downloads/sandbox/app/searchbar.tsx"],"sourcesContent":["import SearchOutlinedIcon from \"@mui/icons-material/SearchOutlined\";\nexport default function SearchBar() {\n  return (\n    <div className=\"flex flex-row items-center w-[80%] h-[10%] bg-white shadow-md p-2 border-black rounded-lg\">\n      <SearchOutlinedIcon />\n      <input className=\"\" type=\"text\" name=\"searchbar\" />\n    </div>\n  );\n}\n"],"names":[],"mappings":";;;;AAAA;;;AACe,SAAS;IACtB,qBACE,6WAAC;QAAI,WAAU;;0BACb,6WAAC,sXAAA,CAAA,UAAkB;;;;;0BACnB,6WAAC;gBAAM,WAAU;gBAAG,MAAK;gBAAO,MAAK;;;;;;;;;;;;AAG3C","debugId":null}},
+    {"offset": {"line": 56, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 62, "column": 0}, "map": {"version":3,"sources":["file:///home/13845k/Downloads/sandbox/app/card.tsx"],"sourcesContent":["import SearchBar from \"./searchbar\";\n\nexport default function Card() {\n  return (\n    <div className=\"w-[80%] h-[40%] bg-gradient-to-br from-blue-100 via-blue-200 to-blue-400 p-8 rounded-2xl\">\n      <SearchBar />\n      <h1 className=\"font-black\">\n        Search for your favourite movies and series.\n      </h1>\n    </div>\n  );\n}\n"],"names":[],"mappings":";;;;AAAA;;;AAEe,SAAS;IACtB,qBACE,6WAAC;QAAI,WAAU;;0BACb,6WAAC,iHAAA,CAAA,UAAS;;;;;0BACV,6WAAC;gBAAG,WAAU;0BAAa;;;;;;;;;;;;AAKjC","debugId":null}},
+    {"offset": {"line": 93, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 99, "column": 0}, "map": {"version":3,"sources":["file:///home/13845k/Downloads/sandbox/app/page.tsx"],"sourcesContent":["import Card from \"./card\";\n\nexport default function Home() {\n  return (\n    <div className=\"w-screen h-screen flex flex-col items-center\">\n      <Card />\n    </div>\n  );\n}\n"],"names":[],"mappings":";;;;AAAA;;;AAEe,SAAS;IACtB,qBACE,6WAAC;QAAI,WAAU;kBACb,cAAA,6WAAC,4GAAA,CAAA,UAAI;;;;;;;;;;AAGX","debugId":null}},
+    {"offset": {"line": 120, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

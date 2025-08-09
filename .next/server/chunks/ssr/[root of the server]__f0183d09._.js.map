@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 15, "column": 0}, "map": {"version":3,"sources":["file:///home/13845k/Downloads/sandbox/app/movie-cards.tsx"],"sourcesContent":["\"use client\";\nimport { useEffect, useState } from \"react\";\n\nexport default function MovieCards() {\n  const [movies, setMovies] = useState([]);\n\n  useEffect(() => {\n    const fetchMovies = async () => {\n      try {\n        const response = await fetch(\n          \"https://www.omdbapi.com/?apikey=b26a5dfb&s=batman\"\n        );\n        // \" http://www.omdbapi.com/?i=tt3896198&apikey=b26a5dfb\"\n        console.log(\"🚀 ~ fetchMovies ~ response:\", response);\n      } catch (error) {\n        console.error(\"Error fetching movies:\", error);\n      }\n    };\n    fetchMovies();\n  }, []);\n  return (\n    <div>\n      <ul>{/* {movies.map(movie => )} */}</ul>\n    </div>\n  );\n}\n"],"names":[],"mappings":";;;;AACA;AADA;;;AAGe,SAAS;IACtB,MAAM,CAAC,QAAQ,UAAU,GAAG,CAAA,GAAA,oUAAA,CAAA,WAAQ,AAAD,EAAE,EAAE;IAEvC,CAAA,GAAA,oUAAA,CAAA,YAAS,AAAD,EAAE;QACR,MAAM,cAAc;YAClB,IAAI;gBACF,MAAM,WAAW,MAAM,MACrB;gBAEF,yDAAyD;gBACzD,QAAQ,GAAG,CAAC,gCAAgC;YAC9C,EAAE,OAAO,OAAO;gBACd,QAAQ,KAAK,CAAC,0BAA0B;YAC1C;QACF;QACA;IACF,GAAG,EAAE;IACL,qBACE,6WAAC;kBACC,cAAA,6WAAC;;;;;;;;;;AAGP","debugId":null}},
+    {"offset": {"line": 49, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}
